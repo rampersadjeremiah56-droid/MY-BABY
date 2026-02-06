@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Will You Be My Valentine?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Will you be my Valentine?</h1>
+    <div class="buttons">
+      <button id="yes">YES</button>
+      <button id="no">NO</button>
+    </div>
+    <p id="response"></p>
+  </div>
+
+  <script>
+    const yesBtn = document.getElementById('yes');
+    const noBtn = document.getElementById('no');
+    const response = document.getElementById('response');
+
+    yesBtn.addEventListener('click', () => {
+      response.textContent = "I knew it ❤️ Happy Valentine’s Day, my angel.";
+      response.style.color = "#d81b60";
+    });
+
+    noBtn.addEventListener('click', () => {
+      response.textContent = "❌ Error. Try again.";
+      response.style.color = "#f06292";
+    });
+  </script>
+</body>
+</html>
